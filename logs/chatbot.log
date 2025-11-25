@@ -1,0 +1,28 @@
+2025-10-29 16:57:59,186 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 16:57:59,187 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 16:58:06,923 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 16:58:06,924 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 16:58:09,755 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 16:58:09,756 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 16:58:22,537 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-10-29 16:58:46,846 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 16:58:46,847 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 16:58:46,942 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-10-29 16:58:54,083 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 16:58:54,084 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 16:58:54,189 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-10-29 16:59:02,382 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 16:59:02,383 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 16:59:02,496 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-10-29 16:59:38,076 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 16:59:38,077 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 16:59:38,290 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-10-29 16:59:55,419 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 16:59:55,420 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 16:59:55,647 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-10-29 17:00:14,754 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 17:00:14,755 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 17:00:15,005 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-10-29 17:00:34,705 - chatbot - INFO - Starting new session, logs saved to logs/chatbot.log
+2025-10-29 17:00:34,706 - chatbot - INFO - Application started with log file: logs/chatbot.log
+2025-10-29 17:00:35,018 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
